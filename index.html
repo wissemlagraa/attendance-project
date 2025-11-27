@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance System</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#attendance">Attendance</a>
+    <a href="#add-student">Add Student</a>
+    <a href="#report-section">Reports</a>
+  </nav>
+
+  <!-- Attendance Section -->
+  <section id="attendance">
+    <h2>Attendance Table</h2>
+
+    <label>Search:</label>
+    <input type="text" id="searchName" placeholder="Type name...">
+
+    <div class="sort-buttons">
+      <button id="sortAbs">Sort by Absences</button>
+      <button id="sortPart">Sort by Participation</button>
+    </div>
+    <p id="sortMessage"></p>
+
+    <table id="attendanceTable">
+      <thead>
+        <tr>
+          <th>Last</th>
+          <th>First</th>
+          <th>S1</th><th>P1</th>
+          <th>S2</th><th>P2</th>
+          <th>S3</th><th>P3</th>
+          <th>S4</th><th>P4</th>
+          <th>S5</th><th>P5</th>
+          <th>S6</th><th>P6</th>
+          <th>Abs</th>
+          <th>Part</th>
+          <th>Message</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ahmed</td><td>Sara</td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td>0</td><td>0</td><td></td>
+          <td><button class="deleteBtn">❌</button></td>
+        </tr>
+        <tr>
+          <td>Yacine</td><td>Ali</td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td><input type="checkbox" class="presence"></td>
+          <td><input type="checkbox" class="participation"></td>
+          <td>0</td><td>0</td><td></td>
+          <td><button class="deleteBtn">❌</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="buttons">
+      <button id="showReport">Show Report</button>
+      <button id="highlightBtn">Highlight Excellent</button>
+      <button id="resetBtn">Reset Colors</button>
+    </div>
+  </section>
+
+  <!-- Add Student Section -->
+  <section id="add-student">
+    <h2>Add Student</h2>
+
+    <form id="studentForm">
+      <label>ID:</label>
+      <input type="text" id="studentId"><span class="error" id="idError"></span><br>
+
+      <label>Last Name:</label>
+      <input type="text" id="lastName"><span class="error" id="lastNameError"></span><br>
+
+      <label>First Name:</label>
+      <input type="text" id="firstName"><span class="error" id="firstNameError"></span><br>
+
+      <label>Email:</label>
+      <input type="text" id="email"><span class="error" id="emailError"></span><br>
+
+      <button type="submit">Add Student</button>
+    </form>
+
+    <p id="confirmation"></p>
+  </section>
+
+  <!-- Reports Section -->
+  <section id="report-section">
+    <h2>Reports</h2>
+    <div id="report"></div>
+    <canvas id="reportChart"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

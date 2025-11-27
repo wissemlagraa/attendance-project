@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding-top: 60px; /* leave space for fixed navbar */
+  background-color: #f4f4f9;
+}
+
+.navbar {
+  background-color: #3b1b9a;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover { color: #ffeb3b; }
+
+section {
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 1200px;
+  background-color: white;
+  margin-bottom: 30px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.green { background-color: #a5d6a7; }
+.yellow { background-color: #fff59d; }
+.red { background-color: #ef9a9a; }
+
+.error { color: red; font-size: 12px; margin-left: 5px; }
+
+.sort-buttons { margin: 10px 0; display: flex; gap: 10px; }
+
+button {
+  padding: 5px 12px;
+  margin: 5px 2px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3b1b9a;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover { background-color: #5e35b1; }
+
+#report { margin-top: 20px; }
+
+input[type=text] { padding: 5px; margin: 5px 0; width: 200px; }
